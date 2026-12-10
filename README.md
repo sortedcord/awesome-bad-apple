@@ -123,6 +123,10 @@ A curated list of all platforms where people have been successful in playing ["B
 - [Beatboxing](https://www.youtube.com/watch?v=itZqqSUDAkI)
 - [Recursive](https://www.youtube.com/watch?v=I-uQQ6KEgYo)
 
+## Simulations
+
+- [Hodgkin-Huxley squid giant axons](https://www.youtube.com/watch?v=tLI3tzxWL98) Video rendered with 172,800 simulated squid giant axon models (one per pixel) and audio through 8,192 more. Code: https://github.com/zenoamo/bad-apple-hodgkin-huxley
+
 ## IRL Nature
 
 - [Grass](https://www.youtube.com/watch?v=u-1GCGZNotA)
